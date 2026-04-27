@@ -1,0 +1,13 @@
+[project]
+name = "agent-knowledge-hub"
+version = "0.1.0"
+description = "Agent Development Ecosystem Knowledge Management and Reuse Mechanism"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+agent-kb = "integrator.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

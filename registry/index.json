@@ -1,0 +1,75 @@
+{
+  "version": "1.1.0",
+  "last_updated": "2026-04-27",
+  "knowledge": {
+    "rules": [
+      {
+        "id": "agent-workflow",
+        "name": "Agent Workflow Rule",
+        "path": "knowledge/rules/agent-workflow.md",
+        "universality": "L1",
+        "dependency": "zero"
+      },
+      {
+        "id": "release-gate",
+        "name": "Release Gate Rule",
+        "path": "knowledge/rules/release-gate.md",
+        "universality": "L2",
+        "dependency": "zero"
+      }
+    ],
+    "workflows": [
+      {
+        "id": "handoff",
+        "name": "Handoff Workflow",
+        "path": "knowledge/workflows/handoff.md",
+        "universality": "L1",
+        "dependency": "light"
+      },
+      {
+        "id": "review",
+        "name": "Review Workflow",
+        "path": "knowledge/workflows/review.md",
+        "universality": "L1",
+        "dependency": "light"
+      },
+      {
+        "id": "cursor-task-template",
+        "name": "Cursor Task Prompt Template",
+        "path": "knowledge/workflows/cursor-task-template.md",
+        "universality": "L1",
+        "dependency": "light"
+      }
+    ],
+    "tools": [
+      {
+        "id": "sync-agent-rules",
+        "name": "Agent Rules Sync Tool",
+        "path": "knowledge/tools/sync-agent-rules.py",
+        "universality": "L1",
+        "dependency": "zero"
+      },
+      {
+        "id": "watch-handoff",
+        "name": "Handoff Watcher",
+        "path": "knowledge/tools/watch_handoff.py",
+        "universality": "L1",
+        "dependency": "zero"
+      },
+      {
+        "id": "handoff-state",
+        "name": "Handoff State Manager",
+        "path": "knowledge/tools/handoff_state.py",
+        "universality": "L1",
+        "dependency": "zero"
+      },
+      {
+        "id": "relay-to-cursor",
+        "name": "Relay to Cursor Script",
+        "path": "knowledge/tools/relay_to_cursor.py",
+        "universality": "L1",
+        "dependency": "light"
+      }
+    ]
+  }
+}
